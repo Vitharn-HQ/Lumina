@@ -1,21 +1,15 @@
-# Lumina | Smart City Lighting
-> A Vitarn-HQ Project Factory Production
+# Lumina — Vitharn Labs prototype
 
-![Sustainability Dashboard](https://img.shields.io/badge/UI-Night_City_Theme-yellow)
-![AI-Optimized](https://img.shields.io/badge/AI-Adaptive_Infrastructure-blue)
-![Project Type](https://img.shields.io/badge/Category-Smart_City-green)
+> Lighting dashboard sample. This is not a production service.
 
-## 🌟 Introduction
-Lumina is a next-generation smart city infrastructure platform. It uses AI to optimize street lighting intensity in real-time, significantly reducing energy consumption while maintaining urban safety and reducing light pollution.
+## Run the isolated UI
 
-## 📁 Project Structure
-- `code/backend/`: Adaptive lighting control API (FastAPI).
-- `code/frontend/`: City-grid monitoring dashboard (React).
-- `docs/`: Technical specifications and urban efficiency reports.
+```sh
+cd code/frontend
+npm install --ignore-scripts
+npm run dev -- --host 127.0.0.1
+# Build
+npm run build
+```
 
-## 🚀 Quick Start
-1. Start the lighting engine: `cd code/backend && python main.py`
-2. Start the Lumina terminal: `cd code/frontend && npm run dev`
-
----
-© 2026 Vitarn-HQ. All rights reserved.
+See [audit findings](docs/Labs-Audit.md) for actual implemented capabilities, limits and test evidence. Original design intent remains under docs/Abstract.md. Backend examples, where present, are not required for the browser prototype and are not authorized for production use.
